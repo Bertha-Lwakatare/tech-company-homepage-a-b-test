@@ -22,6 +22,8 @@ Python · pandas · numpy · scipy · seaborn · matplotlib
 - **Multiple comparisons correction:** Bonferroni correction applied across all 6 pairwise comparisons (adjusted α ≈ 0.0083)
 - **Visualization:** Chi-squared distribution plots and a pairwise significance heatmap (seaborn) to communicate results at a glance
 
+![Pairwise significance heatmap](images/3_ENIAC_pairwise_significance.png)
+
 ## Key Findings
 - **A vs. C showed no statistically significant difference** — meaning button copy alone ("SHOP NOW" vs. "SEE DEALS") in white did not significantly change CTR.
 - **All other pairwise comparisons were statistically significant**, with **D (SEE DEALS, red)** performing worst and **C (SEE DEALS, white)** emerging as a strong contender.
